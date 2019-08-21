@@ -6,7 +6,13 @@
 
 # <span style="color: #ff0000;">|注意：查看插入图片的方法请直接翻到文末|</span>
 
-## 段落空格
+> ## 段落和换行
+> 以下是传统 Markdown 格式说明，是大多数（例如此 Wiki 内容） Markdown 的格式，在网站中的 Markdown 均可以使用一个换行符表示另起一段。
+> 一个 Markdown 段落是由一个或多个连续的文本行组成，它的前后要有一个以上的空行。普通的 Markdown 段落不可以用空格或制表符来缩进。
+> 
+> > 空行：一行之内只包含回车换行、空格、制表符。
+
+## 空格
 在阅读文章时会发现这里的文章大多没有按照中文习惯在段首空两个汉字格，可以使用以下两种空格的累积达到段首空两个汉字格的目的。
 - `&ensp;`  
 它叫“半角空格”，全称是 En Space ， en 是字体排印学的计量单位，为 em 宽度的一半。此空格有个相当稳健的特性，就是**其占据的宽度正好是 1/2 个中文宽度**，而且基本上不受字体影响。
@@ -195,20 +201,21 @@ int main()
 Markdown 使用一种和链接很相似的语法来标记图片
 
 行内式的图片语法如下： 
-`![图片下方文字](图片相对路径或绝对路径)`
+- `![图片下方文字](图片相对路径或绝对路径)`
+- `![图片下方文字](图片相对路径或绝对路径 "可选标题")`
 
-**详细叙述如下：** 一个惊叹号`!`接着一个`方括号`，里面放上图片的替代文字 接着一个`普通括号`，里面放上图片的网址。 
+**详细叙述如下：** 一个惊叹号`!`接着一个`方括号`，里面放上图片的替代文字 接着一个`普通括号`，里面放上图片的网址，最后还可以用引号包住并加上 选择性的'title'文字。 
 
 > **请注意:这意味着你的图片必须传到网上才能使用。**  
 > **如果你的图片没有传到网上，你可以使用[新浪微博相册](http://photo.weibo.com/)、[路过图床](https://imgchr.com/)、[免费图床](https://www.picb.cc/)、[极简图床](http://www.jiantuku.com/)等可以提供图片固定网址的图床。**
 
 例如：
 ```
-![Banner-lg](https://zzfls20-17.github.io/BlosSym/pic/banner-lg.png)
-![Banner-sm](https://zzfls20-17.github.io/BlosSym/pic/banner-sm.png)
+![Banner-lg](https://zzfls20-17.github.io/blossym/pic/banner-lg.png "宽屏Banner")
+![Banner-sm](https://zzfls20-17.github.io/blossym/pic/banner-sm.png "窄屏Banner")
 ```
-![Banner-lg](https://zzfls20-17.github.io/BlosSym/pic/banner-lg.png)
-![Banner-sm](https://zzfls20-17.github.io/BlosSym/pic/banner-sm.png)
+![Banner-lg](https://zzfls20-17.github.io/blossym/pic/banner-lg.png "宽屏Banner")
+![Banner-sm](https://zzfls20-17.github.io/blossym/pic/banner-sm.png "窄屏Banner")
 
 ## 自动链接
 Markdown 支持以比较简短的自动链接形式来处理网址和电子邮件信箱，只要是用方括号包起来， Markdown 就会自动把它转成链接。一般网址的链接文字就和链接地址一样，例如： 
