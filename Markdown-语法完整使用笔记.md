@@ -220,11 +220,11 @@ Markdown 使用一种和链接很相似的语法来标记图片
 ## 自动链接
 Markdown 支持以比较简短的自动链接形式来处理网址和电子邮件信箱，只要是用方括号包起来， Markdown 就会自动把它转成链接。一般网址的链接文字就和链接地址一样，例如： 
 ```
-http://zzfls20-17.github.io/  
-<http://zzfls20-17.github.io/>  
+https://zzfls20-17.github.io/  
+<https://zzfls20-17.github.io/>  
 ```
-http://zzfls20-17.github.io/  
-<http://zzfls20-17.github.io/>  
+https://zzfls20-17.github.io/  
+<https://zzfls20-17.github.io/>  
 
 ## 反斜杠
 Markdown 可以利用反斜杠来插入一些在语法中有其它意义的符号，例如：如果你想要用星号加在文字旁边的方式来做出强调效果（但不用`<em>`标签），你可以在星号的前面加上反斜杠： Markdown 支持以下这些符号前面加上反斜杠来帮助插入普通的符号：
